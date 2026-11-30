@@ -4,9 +4,9 @@ Bu repo, [kaayra2000.github.io](https://kaayra2000.github.io) adresinde GitHub P
 
 ## İçerik
 
-- Hakkımda, deneyim, eğitim, yayınlar, öne çıkan projeler ve eğitmenlik bölümleri
+- CV ile aynı bölümler: özet, eğitim, teknik beceriler, deneyim, staj, eğitmenlik, yayınlar, projeler, gönüllülük, sertifikalar
 - Türkçe ve İngilizce CV indirme bağlantıları (`assets/cv_tr.pdf`, `assets/cv_en.pdf`)
-- Sistem temasına göre otomatik açık/koyu görünüm
+- CV PDF ile aynı görünüm (LaTeX CV renkleri ve düzeni)
 
 ## Dizin Yapısı
 
