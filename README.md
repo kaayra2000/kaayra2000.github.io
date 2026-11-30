@@ -1,35 +1,23 @@
 # Kişisel Web Sitesi
 
-Bu repo, GitHub Pages üzerinde yayınlanan kişisel web sitesinin kaynaklarını
-içerir. Site saf HTML, CSS ve JavaScript ile hazırlanmıştır; ek bir derleme
-aracı gerektirmez.
+Bu repo, [kaayra2000.github.io](https://kaayra2000.github.io) adresinde GitHub Pages ile yayınlanan kişisel sitenin kaynaklarını içerir. Site tek sayfalık, derleme gerektirmeyen saf HTML ve CSS'tir.
 
-## Özellikler
+## İçerik
 
-- Hakkımda ve oyunlar sayfaları
-- Türkçe ve İngilizce CV bağlantıları
-- Açık, orta açık, orta koyu ve koyu tema seçenekleri
-- JavaScript ile dinamik sayfa yükleme
-- Masaüstü ve mobil ekranlara uyumlu temel arayüz
+- Hakkımda, deneyim, eğitim, yayınlar, öne çıkan projeler ve eğitmenlik bölümleri
+- Türkçe ve İngilizce CV indirme bağlantıları (`assets/cv_tr.pdf`, `assets/cv_en.pdf`)
+- Sistem temasına göre otomatik açık/koyu görünüm
 
 ## Dizin Yapısı
 
-- `index.html`: giriş sayfası ve navigasyon
-- `html/`: sayfa içerikleri ve küçük tarayıcı oyunları
-- `css/`: tema ve yerleşim stilleri
-- `js/`: sayfa yükleme, tema ve yardımcı fonksiyonlar
-- `assets/`: Türkçe ve İngilizce CV PDF dosyaları
-- `data.json`: profil bilgileri
+- `index.html`: sayfa içeriği
+- `style.css`: stiller
+- `assets/`: profil fotoğrafı ve CV PDF dosyaları
 
 ## Yerel Çalıştırma
-
-Tarayıcıların yerel dosya kısıtlamalarına takılmamak için basit bir HTTP
-sunucusu kullanılabilir:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Ardından `http://localhost:8000` adresi açılır.
-
-`main` branch'ine gönderilen değişiklikler GitHub Pages tarafından yayınlanır.
+Ardından `http://localhost:8000` adresi açılır. `main` branch'ine gönderilen değişiklikler GitHub Pages tarafından yayınlanır.
